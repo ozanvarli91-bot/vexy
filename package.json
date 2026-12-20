@@ -1,0 +1,21 @@
+{
+  "name": "vexy",
+  "version": "1.0.0",
+  "description": "VEXY AI Command Center",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^13.2.0",
+    "express": "^4.22.3",
+    "jsonwebtoken": "^9.0.3",
+    "ws": "^8.23.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
